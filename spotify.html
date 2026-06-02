@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png">Spotify</li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <div class="songlist">
+            <h1> Best of NcS - No copyright</h1>
+            <div class="songcontainer">
+
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="0"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="1"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="2"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="3"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="4"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+                <div class="songitems">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songname">love you</span>
+                    <span class="songlistplay"><span class="timestamp">23:35<i id="9"
+                                class="songitemplay fa-solid fa-circle-play"></i></span></span>
+                </div>
+
+
+            </div>
+        </div>
+        <div class="banar"></div>
+    </div>
+
+    <div class="bottom">
+        <input type="range" id="myyprogress" value="0" name="range" min="0" max="100">
+        <div class="icons">
+            <i class="fa-solid fa-backward" id="previous"></i>
+            <i class="songitemplay fa-solid fa-circle-play" id="masterplay"></i>
+            <i class="fa-solid fa-forward" id="next"></i>
+
+        </div>
+        <div class="info">
+            <img src="playing.gif" alt="song" width="20px" id="gif" ><span id="songjon">Love you</span>
+        </div>
+    </div>
+    <script src="spotify.js"></script>
+
+</body>
+
+</html>

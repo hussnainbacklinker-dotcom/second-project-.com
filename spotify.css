@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+
+.container {
+   min-height: 75vh;
+   background-color: black;
+   color: white;
+   display: flex;
+   margin: 23px auto;
+   width: 72%;
+   border-radius: 10px;
+   padding: 2rem;
+   background-image: url(bg.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   
+}
+
+nav ul {
+    color: white;
+    display: flex;
+    align-items: center;
+    background-color: black;
+    height: 3rem;
+    color: white;
+    list-style-type: none;
+
+}
+
+nav ul li {
+
+    padding: 0 12px;
+
+}
+
+ul .brand img {
+    width: 2rem;
+    margin-right: 0.5rem;
+    display: flex;
+    align-items: center;
+
+
+
+}
+
+.brand {
+
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.6rem;
+
+}
+
+.bottom {
+    background-color: black;
+    height: 7rem;
+    position: sticky;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#myyprogress {
+    width: 140vh;
+    cursor: pointer;
+}
+
+.icons i {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+
+.songitems{
+    height: 2.4rem;
+    background-color: white;
+    display: flex;
+    color:black;
+    margin: 12px 0;
+    justify-content: space-between;
+    padding-left: 13px;
+    border-radius: 20px;
+    align-items: center;
+
+}
+
+.songcontainer{
+    margin-top: 4rem;
+}
+
+.songitems img{
+    border-radius: 34px;
+    width: 35px;
+    padding-bottom: 1px;
+    padding-top: 1px;
+}
+
+.timestamps i
+{
+    cursor:pointer;
+
+}
+.timestamps{
+    margin: 0 23px;
+}
+
+.info {
+    position:absolute;
+    left:17vw;
+}
+
+.info img{
+    opacity: 0;
+    transition: opacity 0.6s ease-in;
+}
+
+
+
